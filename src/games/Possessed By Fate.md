@@ -3,7 +3,7 @@ title: "Possessed By Fate"
 pubDate: 2026-09-30
 description: "A yuri romance. After a ghost takes her apartment, a ghost hunter becomes the hunted—with her body the prize."
 image:
-    url: '../../tcndthumb.png'
+    url: '../../PbF_cover.png'
     alt: 'Belial looks at the player affectionately with a red string in the background.'
 tags: ["yuri","visual novel", "paranormal"]
 ---
